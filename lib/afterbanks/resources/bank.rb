@@ -22,7 +22,7 @@ module Afterbanks
       def list(ordered: false)
         response, debug_id = Afterbanks.api_call(
           method: :get,
-          path:   '/forms/'
+          path:   '/V3/forms/'
         )
 
         Response.new(

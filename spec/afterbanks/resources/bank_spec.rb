@@ -3,7 +3,7 @@ require "spec_helper"
 describe Afterbanks::Bank do
   describe "#list" do
     before do
-      stub_request(:get, "https://api.afterbanks.com/forms/")
+      stub_request(:get, "https://api.afterbanks.com/V3/forms/")
         .to_return(
           status:  200,
           body:    response_json(resource: 'bank', action: 'list'),
